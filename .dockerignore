@@ -1,0 +1,40 @@
+# Docker Ignore File
+# Verhindert das Kopieren unnötiger Dateien
+
+# Dependencies
+node_modules
+npm-debug.log
+yarn-error.log
+
+# Next.js build Ordner
+.next
+.next-build
+out
+
+# Entwicklungs-Dateien
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE & Editor
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git
+.gitignore
+
+# Dokumentation (optional)
+*.md
+!README.md
+
+# Tests
+coverage
+.nyc_output
